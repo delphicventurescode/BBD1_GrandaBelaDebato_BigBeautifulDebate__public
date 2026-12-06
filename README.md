@@ -16,4 +16,6 @@ This sort of a debate format is designed for polymaths, those who can effortless
 
 [+]
 
-A number of topics have been chosen as debate topics. Thes
+A number of topics have been chosen as debate topics. These have been made available under the TOP1__... directory.
+
+[+]
